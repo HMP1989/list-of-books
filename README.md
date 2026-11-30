@@ -1,9 +1,6 @@
 # List of Books Project
 This is a **List of Books** web application built using **Vite** and **React**. It demonstrates usage of popular React libraries such as **React Bootstrap** for UI components, **react-toastify** for toast notifications, and **uuid** for unique ID generation. The project is styled with **Bootstrap CSS** to provide a clean and responsive design.
 
-## Live Demo
-🔗 [https://hmp1989.github.io/list-of-books/](https://hmp1989.github.io/list-of-books/)
-
 ## Features
 - Create, list, and manage books with unique identifiers.
 - Persist books data in **localStorage** so that data remains across page reloads.

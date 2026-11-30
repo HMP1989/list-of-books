@@ -5,7 +5,7 @@ const BookRow = ({ book, deleteBook }) => {
       <td>{book.title}</td>
       <td>{book.author}</td>
       <td onClick={() => deleteBook(book.number)}>
-        <img src={`${import.meta.env.BASE_URL}icons/trash.svg`} className="trash" alt="Delete" />
+        <img src="./icons/trash.svg" className="trash" />
       </td>
     </tr>
   );
